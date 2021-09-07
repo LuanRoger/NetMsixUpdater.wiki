@@ -25,4 +25,9 @@ msixUpdater.DownlaodUpdate(Consts.MSIX_OUTPUT);
 
 ***
 
+## Wiki sections
+1. [Instalation](https://github.com/LuanRoger/NetMsixUpdater/wiki/2.-Instalation)
+2. [Yaml Model](https://github.com/LuanRoger/NetMsixUpdater/wiki/3.-Yaml-Model)
+3. [MsixUpdater](https://github.com/LuanRoger/NetMsixUpdater/wiki/4.-MsixUpdater)
+
 ### See also in [NuGet](https://www.nuget.org/packages/NetMsixUpdater)
