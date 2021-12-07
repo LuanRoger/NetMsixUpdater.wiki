@@ -1,7 +1,7 @@
 # Welcome to the NetMsixUpdater wiki!
 NetMsixUpdater is a library that allows complete and integrated updates for .msix installers with full control within the code.
 
-### Use Example
+## Use Example
 ```yaml
 version: 0.6.9.0
 url: https://github.com/LuanRoger/ProjectBook/releases/download/v0.6.9-beta/ProjectBook.Pakage_0.6.9.0_AnyCPU.msix
